@@ -144,7 +144,7 @@ int main(void)
     return 0;
 }
 
-/* -------------------- GENERAL USER INTERFACE -------------------- */
+
 
 void heading(void)
 {
